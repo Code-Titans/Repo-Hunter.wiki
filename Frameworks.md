@@ -1,0 +1,1 @@
+We will use `NextJS` in the project. Please seek to understand the framework before you start working on features.
