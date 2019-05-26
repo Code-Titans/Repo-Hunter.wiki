@@ -44,11 +44,11 @@ Since the git-flow does not have a provision for `bug-fix` branches we use the f
     ```
 ## Commit message conventions
 
-* Provide a brief description of the change in the first line.
+* Provide a brief description of the change in the first line as the title of the commit.
 * Insert a single blank line after the first line.
 * Provide a detailed description of the change in the following lines, breaking paragraphs where needed.
 * The first line should be limited to 50 characters and should not end with a period.
 * Subsequent lines should be wrapped at 72 characters.
-  vim (the default $EDITOR on most distros) can wrap automatically lines for you. In most cases you just need to copy the example vimrc file (which can be found somewhere like /usr/share/vim/vim74/vimrc_example.vim) to ~/.vimrc if you don't have one already.
+  vim (the default $EDITOR on most distros) can wrap automatically lines for you. In most cases you just need to copy the example vimrc file (which can be found somewhere like /usr/share/vim/vim74/vimrc_example.vim) to ~/.vimrc if you don't have one already.v
 * After editing a paragraph, you can re-wrap it by pressing escape, ensuring the cursor is within the paragraph and typing gqip.
 * Put the 'Change-id', 'Story: xxxx', and 'Task: yyyy' (or 'Closes-Bug #NNNNN' and 'blueprint NNNNNNNNNNN' if the project still uses Launchpad) lines at the very end
