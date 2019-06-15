@@ -49,3 +49,13 @@ Since the git-flow does not have a provision for `bug-fix` branches we use the f
 * Provide a detailed description of the change in the following lines, breaking paragraphs where needed.
 * The first line should be limited to 50 characters and should not end with a period.
 * Subsequent lines should be wrapped at 72 characters.
+
+Below is an example of a commit message:
+```
+Merge local and remote schemas
+
+This commit merges both local and Github remote schema into one combine
+schema. with this, we can be able to access so much data from the
+underlying API with one single query. It also introduces new libraries 
+such as node-fetch, apollo-link, apollo-link-http
+```
