@@ -1,6 +1,6 @@
 ## What will CSS look like in Repo-Hunter?
 
-We will use CSS Modules in writing CSS, a futhur description is on [css modules](https://github.com/css-modules/css-modules)
+We will use CSS Modules in writing CSS, a further description is on [css modules](https://github.com/css-modules/css-modules)
 
 
 #### CSS modules- styling in javascript
@@ -51,5 +51,12 @@ We will use CSS Modules in writing CSS, a futhur description is on [css modules]
   </form>
 </div>
 
+```
+## Naming CSS files
+- File naming convention will ensure that we name our CSS files using the exact name of the component file that they are associated with.
+
+```
+Header.js
+Header.scss
 ```
  
