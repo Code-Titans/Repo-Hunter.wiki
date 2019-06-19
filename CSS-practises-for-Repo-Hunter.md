@@ -24,10 +24,10 @@ We will use CSS Modules in writing CSS, a further description is on [css modules
 - It's possible to compose class names from other CSS Modules.
 ```
 .OtherClassName {
-  composes: className from "./style.css";
+  composes: ClassName from "./style.css";
 }
 .element {
-  composes: PaddingLarge MarginasSmall from "./layout.css";
+  composes: PaddingLarge MarginSmall from "./layout.css";
 }
 ```
 ## Usage with preprocessors
